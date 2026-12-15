@@ -47,12 +47,12 @@ All final metrics use population formulas ($N = 3$) referencing the observation 
 ## Visual Representations
 
 ### Daily Movement Across Days 1–3
-![Temperature and Ice Cream Sales Across Days](images/trend_chart.png)
+![Temperature and Ice Cream Sales Across Days]
 
 This line chart tracks Temperature (°C) and Ice Cream Sales ($) across Days 1, 2, and 3. Both series rise together from Day 1 to Day 2 and fall together on Day 3, visually reinforcing the positive covariance between the two variables.
 
 ### Correlation Scatter Plot & Trendline
-![Correlation Scatter Plot](images/scatter_correlation_chart.png)
+![Correlation Scatter Plot]
 
 This scatter plot compares Temperature (°C) on the horizontal axis against Ice Cream Sales ($) on the vertical axis. All three observations align along a straight upward trendline, supporting the correlation coefficient of $r = +1.00$.
 
